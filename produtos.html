@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMORA — Todos os Produtos</title>
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="adicionar-ao-estilo.css">
+</head>
+<body>
+
+  <header class="cabecalho">
+    <div class="cabecalho-logo">
+      <p class="logo-nome">LUMORA</p>
+      <p class="logo-subtitulo">Beleza Natural</p>
+    </div>
+    <nav class="cabecalho-nav">
+      <a href="index.html" class="nav-link ativo">Home</a>
+      <a href="produtos.html" class="nav-link">Produtos</a>
+      <a href="#" class="nav-link">Kits</a>
+      <a href="sobre.html" class="nav-link">Sobre Nós</a>
+      <a href="contato.html" class="nav-link">Contato</a>
+    </nav>
+    <div class="cabecalho-icones">
+      <a href=""><i class="ti ti-search"></i></a>
+      <a href="conta.html"><i class="ti ti-user"></i></a>
+      <div class="icone-carrinho">
+        <a href="carrinho.html"><i class="ti ti-shopping-cart"></i></a>
+        <span class="carrinho-contador">2</span>
+      </div>
+    </div>
+  </header>
+
+  
+  <section class="produtos-topo">
+    <nav class="breadcrumb">
+      <a href="index.html">HOME</a> / <span>PRODUTOS</span>
+    </nav>
+    <h2 class="produtos-titulo">Todos os Produtos</h2>
+  </section>
+
+  
+  <section class="produtos-corpo">
+    
+    <aside class="filtros-sidebar">
+      <div class="filtros-cabecalho">
+        <h3>Filtros</h3>
+        <a href="produtos.html" class="filtros-limpar">Limpar tudo</a>
+      </div>
+
+      <div class="filtro-bloco">
+        <h4>ORDENAR POR</h4>
+        <button type="button" class="filtro-select">
+          Mais Relevantes <span>▾</span>
+        </button>
+      </div>
+
+      <div class="filtro-bloco">
+        <h4>CATEGORIA</h4>
+        <label><input type="checkbox"> Sérum</label>
+        <label><input type="checkbox"> Hidratantes</label>
+        <label><input type="checkbox"> Óleos</label>
+        <label><input type="checkbox"> Esfoliantes</label>
+        <label><input type="checkbox"> Protetores</label>
+        <label><input type="checkbox"> Kits</label>
+      </div>
+
+      <div class="filtro-bloco">
+        <h4>TIPO DE PELE</h4>
+        <label><input type="checkbox"> Pele seca</label>
+        <label><input type="checkbox"> Pele oleosa</label>
+        <label><input type="checkbox"> Pele mista</label>
+        <label><input type="checkbox"> Pele sensível</label>
+        <label><input type="checkbox"> Todos os tipos</label>
+      </div>
+
+      <div class="filtro-bloco">
+        <h4>FAIXA DE PREÇO</h4>
+        <div class="filtro-preco">
+          <input type="range" min="0" max="500" value="150" disabled>
+          <div class="filtro-preco-valores">
+            <span>R$0</span><span>R$150</span><span>R$500</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="filtro-bloco">
+        <h4>AVALIAÇÃO</h4>
+        <label><input type="checkbox"> ★★★★★</label>
+        <label><input type="checkbox"> ★★★★☆</label>
+        <label><input type="checkbox"> ★★★☆☆</label>
+      </div>
+
+      <div class="filtro-bloco">
+        <h4>BENEFÍCIO</h4>
+        <label><input type="checkbox"> Hidratação</label>
+        <label><input type="checkbox"> Anti-idade</label>
+        <label><input type="checkbox"> Iluminação</label>
+        <label><input type="checkbox"> Firmeza</label>
+        <label><input type="checkbox"> Calmante</label>
+      </div>
+    </aside>
+
+    
+    <div class="produtos-conteudo">
+      
+      <div class="filtros-ativos">
+        <span class="tag-filtro">Sérum <a href="#">✕</a></span>
+        <span class="tag-filtro">Em estoque <a href="#">✕</a></span>
+      </div>
+
+      
+      <div class="produtos-grid">
+        <article class="produto-card">
+          <span class="produto-badge">MAIS VENDIDO</span>
+          <div class="produto-imagem"></div>
+        </article>
+        <a href="produtoselecionado.html"><article class="produto-card"><div class="produto-imagem"></div></article></a>
+        <a href="produtoselecionado.html"><article class="produto-card"><div class="produto-imagem"></div></article></a>
+        <a href="produtoselecionado.html"><article class="produto-card"><div class="produto-imagem"></div></article></a>
+        <a href="produtoselecionado.html"><article class="produto-card"><div class="produto-imagem"></div></article></a>
+        <a href="produtoselecionado.html"><article class="produto-card"><div class="produto-imagem"></div></article></a>
+        <a href="produtoselecionado.html"><article class="produto-card"><div class="produto-imagem"></div></article></a>
+        <a href="produtoselecionado.html"><article class="produto-card"><div class="produto-imagem"></div></article></a>
+        <a href="produtoselecionado.html"><article class="produto-card"><div class="produto-imagem"></div></article></a>
+      </div>
+    </div>
+  </section>
+
+ 
+  <footer class="rodape">
+    <div class="rodape-placeholder">rodapé</div>
+  </footer>
+</body>
+</html>

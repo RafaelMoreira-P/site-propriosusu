@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Carrinho - Lumora</title>
+
+    <link rel="stylesheet" href="carrinho.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="cabecalho-logo">
+            <p class="logo-nome">LUMORA</p>
+            <p class="logo-subtitulo">Beleza Natural</p>
+        </div>
+
+        <nav class="cabecalho-nav">
+            <a href="index.html" class="nav-link ativo">Home</a>
+            <a href="produtos.html" class="nav-link">Produtos</a>
+            <a href="#" class="nav-link">Kits</a>
+            <a href="sobre.html" class="nav-link">Sobre Nós</a>
+            <a href="contato.html" class="nav-link">Contato</a>
+        </nav>
+
+        <div class="cabecalho-icones">
+            <a href="#"><i class="ti ti-search"></i></a>
+            <a href="conta.html"><i class="ti ti-user"></i></a>
+
+            <div class="icone-carrinho">
+                <i class="ti ti-shopping-cart"></i>
+                <span class="carrinho-contador">2</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="carrinho">
+
+        <div class="carrinho-produtos">
+
+            <h1>Meus pedidos / Carrinho de compras</h1>
+
+            <div class="cabecalho-tabela">
+                <span>Produtos</span>
+                <span>Preço</span>
+                <span>Quantidade</span>
+                <span>Total</span>
+            </div>
+
+            <div class="produto">
+
+                <div class="produto-info">
+                    <img src="imagens/carrinho1.png" alt="">
+                    <div>
+                        <h3>Sérum Natural</h3>
+                        <p>500 compras</p>
+                    </div>
+                </div>
+
+                <span class="preco">R$ 89,00</span>
+
+                <div class="quantidade">
+                    <button>-</button>
+                    <span>1</span>
+                    <button>+</button>
+                </div>
+
+                <span class="total">R$ 89,00</span>
+
+            </div>
+
+            <div class="produto">
+
+                <div class="produto-info">
+                    <img src="imagens/carrinho2.png" alt="">
+                    <div>
+                        <h3>Máscara de Hidratação</h3>
+                        <p>600 compras</p>
+                    </div>
+                </div>
+
+                <span class="preco">R$ 49,00</span>
+
+                <div class="quantidade">
+                    <button>-</button>
+                    <span>2</span>
+                    <button>+</button>
+                </div>
+
+                <span class="total">R$ 98,00</span>
+
+            </div>
+
+            <div class="produto">
+
+                <div class="produto-info">
+                    <img src="imagens/carrinho3.png" alt="">
+                    <div>
+                        <h3>Óleo Natural</h3>
+                        <p>300 compras</p>
+                    </div>
+                </div>
+
+                <span class="preco">R$ 129,00</span>
+
+                <div class="quantidade">
+                    <button>-</button>
+                    <span>1</span>
+                    <button>+</button>
+                </div>
+
+                <span class="total">R$ 129,00</span>
+
+            </div>
+
+            <button class="continuar">CONTINUAR COMPRANDO</button>
+
+        </div>
+
+        <aside class="resumo">
+
+            <h2>Valor Final</h2>
+
+            <div class="linha">
+                <span>Subtotal</span>
+                <span>R$ 316,00</span>
+            </div>
+
+            <div class="linha">
+                <span>Descontos</span>
+                <span>R$ 15,00</span>
+            </div>
+
+            <hr>
+
+            <div class="linha total-final">
+                <span>Total</span>
+                <strong>R$ 331,00</strong>
+            </div>
+
+            <button class="checkout">
+                CHECKOUT
+            </button>
+
+        </aside>
+
+    </main>
+
+</body>
+
+</html>

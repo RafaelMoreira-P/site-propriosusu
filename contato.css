@@ -1,0 +1,379 @@
+.cabecalho {
+    background-color: #FAF7F2;
+    border-bottom: 0.5px solid #E8DDD0;
+    padding: 0 48px;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo-nome {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: #2C2215;
+    line-height: 1.1;
+}
+
+.logo-subtitulo {
+    font-size: 9px;
+    color: #A0876E;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.cabecalho-nav {
+    display: flex;
+    gap: 36px;
+    align-items: center;
+}
+
+.nav-link {
+    font-size: 13px;
+    color: #2C2215;
+    font-weight: 400;
+}
+
+.nav-link:hover {
+    color: #C9933A;
+}
+
+.nav-link.ativo {
+    color: #C9933A;
+    border-bottom: 1.5px solid #C9933A;
+    padding-bottom: 2px;
+}
+
+.cabecalho-icones {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 18px;
+    color: #2C2215;
+    cursor: pointer;
+}
+
+.cabecalho-icones i:hover {
+    color: #C9933A;
+}
+
+.icone-carrinho {
+    position: relative;
+}
+
+.carrinho-contador {
+    position: absolute;
+    top: -7px;
+    right: -8px;
+    background-color: #C9933A;
+    color: #fff;
+    font-size: 8px;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Jost', sans-serif;
+}
+
+.carrinho{
+    width: 1200px;
+    margin: 50px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+.carrinho-produtos{
+    width: 820px;
+}
+
+.carrinho-produtos h1{
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.cabecalho-tabela {
+    display: grid;
+    grid-template-columns: 3fr 1fr 1fr 1fr;
+    padding: 15px 0;
+    border-top: 1px solid #D7C8B8;
+    border-bottom: 1px solid #D7C8B8;
+    font-size: 14px;
+    color: #7A6858;
+}
+
+.contato{
+    max-width:1200px;
+    margin:70px auto;
+}
+
+.titulo-contato{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.titulo-contato span{
+    color:#C9933A;
+    letter-spacing:3px;
+    font-size:13px;
+}
+
+.titulo-contato h1{
+    font-family:'Playfair Display',serif;
+    font-size:48px;
+    font-weight:400;
+    color:#2C2215;
+    margin:20px 0;
+}
+
+.linha{
+    width:70px;
+    height:2px;
+    background:#C9933A;
+    margin:20px auto;
+}
+
+.titulo-contato p{
+    font-size:20px;
+    color:#8A7B6A;
+}
+
+.conteudo-contato{
+    display:grid;
+    grid-template-columns:350px 1fr;
+}
+
+.informacoes{
+    background:#302408;
+    color:white;
+    padding:50px;
+}
+
+.informacoes h2{
+    margin-bottom:40px;
+    color:#C9933A;
+    font-size:18px;
+}
+
+.info{
+    display:flex;
+    gap:18px;
+    margin-bottom:35px;
+}
+
+.info i{
+    width:50px;
+    height:50px;
+    border:1px solid #C9933A;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#C9933A;
+    font-size:22px;
+}
+
+.info h3{
+    margin-bottom:5px;
+    color:#C9933A;
+    font-size:16px;
+}
+
+.info p{
+    margin-bottom:5px;
+}
+
+.info small{
+    color:#A89C87;
+}
+
+.formulario{
+    padding:50px 70px;
+    background:white;
+}
+
+.formulario h2{
+    color:#C9933A;
+    margin-bottom:35px;
+    font-size:18px;
+}
+
+.duas-colunas{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.formulario label{
+    display:block;
+    margin:18px 0 8px;
+    color:#777;
+    font-size:13px;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea{
+    width:100%;
+    padding:14px;
+    border:none;
+    background:#4B4748;
+    color:white;
+    border-radius:6px;
+    font-size:14px;
+}
+
+textarea{
+    height:130px;
+    resize:none;
+}
+
+.check{
+    display:flex;
+    gap:10px;
+    margin:20px 0 30px;
+    align-items:flex-start;
+    font-size:13px;
+    color:#777;
+}
+
+button{
+    width:100%;
+    padding:16px;
+    border:none;
+    background:#4B4748;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#C9933A;
+}
+
+.rodape {
+  background-color: #2C2215;
+}
+
+.rodape-principal {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.4fr;
+  gap: 40px;
+  padding: 56px 48px 48px;
+  border-bottom: 0.5px solid rgba(255, 255, 255, 0.1);
+}
+
+.rodape-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  color: #F5E8D6;
+  margin-bottom: 4px;
+}
+
+.rodape-logo-sub {
+  font-size: 10px;
+  color: #C9933A;
+  letter-spacing: 2.5px;
+  margin-bottom: 16px;
+}
+
+.rodape-descricao {
+  font-size: 13px;
+  color: rgba(245, 232, 214, 0.65);
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+.rodape-redes {
+  display: flex;
+  gap: 10px;
+}
+
+.rede-icone {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 0.5px solid rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #F5E8D6;
+  font-size: 15px;
+}
+
+.rede-icone:hover {
+  border-color: #C9933A;
+  color: #C9933A;
+}
+
+.rodape-titulo-coluna {
+  font-size: 11px;
+  color: #C9933A;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.rodape-coluna {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rodape-link {
+  font-size: 13px;
+  color: rgba(245, 232, 214, 0.7);
+}
+
+.rodape-link:hover {
+  color: #C9933A;
+}
+
+.rodape-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13px;
+  color: rgba(245, 232, 214, 0.7);
+}
+
+.rodape-info i {
+  color: #C9933A;
+  font-size: 15px;
+  margin-top: 1px;
+  flex-shrink: 0;
+}
+
+.rodape-fundo {
+  padding: 20px 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.rodape-copyright {
+  font-size: 11px;
+  color: rgba(245, 232, 214, 0.35);
+}
+
+.rodape-links-legais {
+  display: flex;
+  gap: 20px;
+}
+
+.rodape-links-legais a {
+  font-size: 11px;
+  color: rgba(245, 232, 214, 0.35);
+}
+
+.rodape-links-legais a:hover {
+  color: #C9933A;
+}

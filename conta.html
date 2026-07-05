@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMORA — Criar Conta</title>
+  <link rel="stylesheet" href="estilo.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.47.0/tabler-icons.min.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="cabecalho-logo">
+      <p class="logo-nome">LUMORA</p>
+      <p class="logo-subtitulo">Beleza Natural</p>
+    </div>
+    <nav class="cabecalho-nav">
+      <a href="index.html" class="nav-link ativo">Home</a>
+      <a href="produtos.html" class="nav-link">Produtos</a>
+      <a href="#" class="nav-link">Kits</a>
+      <a href="sobre.html" class="nav-link">Sobre Nós</a>
+      <a href="contato.html" class="nav-link">Contato</a>
+    </nav>
+    <div class="cabecalho-icones">
+      <a href=""><i class="ti ti-search"></i></a>
+      <a href="conta.html"><i class="ti ti-user"></i></a>
+      <div class="icone-carrinho">
+        <a href="carrinho.html"><i class="ti ti-shopping-cart"></i></a>
+        <span class="carrinho-contador">2</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="conta-wrapper">
+    <aside class="conta-imagem">
+      <div class="conta-imagem-overlay">
+        <p class="conta-imagem-titulo">Glow Naturally.</p>
+        <p class="conta-imagem-titulo">Live Beautifully.</p>
+      </div>
+    </aside>
+
+    <section class="conta-form">
+      <div class="conta-form-topo">
+        <div class="conta-brand">
+          <span class="conta-brand-icon">☼</span>
+          <p class="conta-brand-nome">LUMORA</p>
+          <p class="conta-brand-tag">RADIATE. REFINE. REVEAL.</p>
+        </div>
+
+        <h2 class="conta-titulo">Create Your Account</h2>
+        <p class="conta-subtitulo">Junte-se à Lumora e comece sua jornada rumo à beleza atemporal.</p>
+      </div>
+
+      <form class="conta-formulario" action="#" method="post">
+        <label class="campo">
+          <span class="campo-label">Nome</span>
+          <span class="campo-input">
+            <i class="ti ti-user"></i>
+            <input type="text" name="nome" placeholder="Digite seu nome" required>
+          </span>
+        </label>
+
+        <label class="campo">
+          <span class="campo-label">E-mail</span>
+          <span class="campo-input">
+            <i class="ti ti-mail"></i>
+            <input type="email" name="email" placeholder="Digite seu e-mail" required>
+          </span>
+        </label>
+
+        <label class="campo">
+          <span class="campo-label">Password</span>
+          <span class="campo-input">
+            <i class="ti ti-lock"></i>
+            <input type="password" name="senha" placeholder="Crie sua senha" required>
+          </span>
+        </label>
+
+        <button type="submit" class="botao-criar">CREATE ACCOUNT</button>
+
+        <p class="conta-rodape-form">
+          Já tem uma conta? <a href="#">Login</a>
+        </p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
